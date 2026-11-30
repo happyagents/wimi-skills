@@ -1,0 +1,32 @@
+{
+  "name": "wimi-review-replies",
+  "version": "0.3.0",
+  "description": "Draft Google review replies for local businesses: core rules, a brand voice builder, and skills for restaurants, cafes, salons and barbers, clinics and dental, gyms, hotels, auto repair, vets and pet businesses, and retail. Made by Wimi.",
+  "author": {
+    "name": "Wimi (Happy Agents)",
+    "email": "wimi@happyagents.io",
+    "url": "https://getwimi.ai"
+  },
+  "homepage": "https://getwimi.ai",
+  "repository": "https://github.com/happyagents/wimi-skills",
+  "license": "MIT",
+  "keywords": [
+    "google reviews",
+    "review replies",
+    "google business profile",
+    "local business",
+    "brand voice",
+    "restaurant",
+    "cafe",
+    "salon",
+    "barbershop",
+    "dental",
+    "clinic",
+    "gym",
+    "hotel",
+    "auto repair",
+    "vet",
+    "retail",
+    "mcp"
+  ]
+}

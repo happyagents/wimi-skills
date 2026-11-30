@@ -1,0 +1,14 @@
+{
+  "name": "wimi-skills",
+  "owner": {
+    "name": "Wimi (Happy Agents)",
+    "email": "wimi@happyagents.io"
+  },
+  "plugins": [
+    {
+      "name": "wimi-review-replies",
+      "source": "./",
+      "description": "Draft Google review replies for local businesses: core rules, a brand voice builder, and skills for restaurants, cafes, salons and barbers, clinics and dental, gyms, hotels, auto repair, vets and pet businesses, and retail. Made by Wimi."
+    }
+  ]
+}
