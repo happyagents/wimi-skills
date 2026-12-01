@@ -6,6 +6,23 @@ Works with Claude, Claude Code, Codex, Cursor, OpenClaw, and other agents that l
 
 Made by [Wimi](https://getwimi.ai/?utm_source=github&utm_medium=readme&utm_campaign=wimi-skills&utm_content=intro), the agent that answers Google reviews for local businesses and posts the replies for you.
 
+## Quick install
+
+Any agent that supports skills:
+
+```
+npx skills add happyagents/wimi-skills
+```
+
+Claude Code:
+
+```
+/plugin marketplace add happyagents/wimi-skills
+/plugin install wimi-review-replies@wimi-skills
+```
+
+[Not technical](https://getwimi.ai/skills?utm_source=github&utm_medium=readme&utm_campaign=wimi-skills&utm_content=quick-install)? Download the zip for your business type from [Releases](https://github.com/happyagents/wimi-skills/releases) and upload it in Claude's settings under Skills. Or skip the setup and let Wimi reply for you, free.
+
 ## Skills in this repo
 
 | Skill | For | What it handles |
@@ -59,7 +76,11 @@ Download the zip for the skill you want from [Releases](https://github.com/happy
 
 ### Codex, Cursor, OpenClaw, and other agents
 
-Copy the folders in `skills/` into your agent's skills folder. For agents that read `AGENTS.md`, cloning this repo into your project is enough: `AGENTS.md` points the agent to the right skill.
+```
+npx skills add happyagents/wimi-skills
+```
+
+Or copy the folders in `skills/` into your agent's skills folder. For agents that read `AGENTS.md`, cloning this repo into your project is enough: `AGENTS.md` points the agent to the right skill.
 
 ## From free skills to Wimi
 
